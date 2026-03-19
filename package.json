@@ -1,0 +1,10 @@
+{
+  "name": "luminary",
+  "version": "1.0.0",
+  "description": "Luminary — Your Daily Light. A free personal growth web app.",
+  "scripts": {
+    "build": "echo 'No build step required'",
+    "start": "npx serve public"
+  },
+  "license": "MIT"
+}
